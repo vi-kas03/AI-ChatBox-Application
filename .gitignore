@@ -1,0 +1,3 @@
+/reactapp/node_modules/ 
+*.log 
+/springapp/target/
